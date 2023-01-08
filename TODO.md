@@ -1,0 +1,3 @@
+- Finalize everything
+- Program everything
+- ~~Add webhook in #dev-logs for this repo~~
